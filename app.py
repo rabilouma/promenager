@@ -54,7 +54,8 @@ def menu():
         print("\n=== ProManager — V0 ===") 
         print("1. Ajouter une demande") 
         print("2. Afficher les demandes") 
-        print("3. Rechercher par identifiant") 
+        print("3. Rechercher par identifiant")
+        print("4. Supprimer une demande") 
         print("0. Quitter") 
         choix = input("Votre choix : ").strip() 
  
